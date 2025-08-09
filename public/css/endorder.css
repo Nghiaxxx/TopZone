@@ -1,0 +1,147 @@
+
+      .success-container {
+        text-align: center;
+        background: #ffffff;
+        padding: 40px;
+        padding-top: 100px;
+        padding-bottom: 400px;
+        border-radius: 15px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        color: #333;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+
+      p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+
+      .checkmark-container {
+        display: inline-block;
+        cursor: pointer;
+        transition: transform 0.2s ease-in-out;
+      }
+
+      .checkmark-container:hover {
+        transform: scale(1.1);
+      }
+
+      .checkmark {
+        width: 80px;
+        height: 80px;
+        background-color: #4caf50;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .checkmark svg {
+        width: 50px;
+        height: 50px;
+        stroke: white;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .checkmark-circle {
+        stroke: white;
+        stroke-width: 2;
+        animation: circle-animation 0.6s ease-in-out forwards;
+      }
+
+      .checkmark-check {
+        stroke-dasharray: 48;
+        stroke-dashoffset: 48;
+        animation: check-animation 0.3s 0.6s ease-in-out forwards;
+      }
+
+      @keyframes circle-animation {
+        from {
+          stroke-dasharray: 150;
+          stroke-dashoffset: 150;
+        }
+        to {
+          stroke-dasharray: 150;
+          stroke-dashoffset: 0;
+        }
+      }
+
+      @keyframes check-animation {
+        from {
+          stroke-dashoffset: 48;
+        }
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      button {
+    appearance: none;
+    background-color: #fafbfc;
+    border: 1px solid rgba(27, 31, 35, 0.15);
+    border-radius: 6px;
+    box-shadow:
+      rgba(27, 31, 35, 0.04) 0 1px 0,
+      rgba(255, 255, 255, 0.25) 0 1px 0 inset;
+    box-sizing: border-box;
+    color: #24292e;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    list-style: none;
+    padding: 6px 16px;
+    position: relative;
+    transition: background-color 0.2s cubic-bezier(0.3, 0, 0.5, 1);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    vertical-align: middle;
+    white-space: nowrap;
+    word-wrap: break-word;
+  }
+  
+  button:hover {
+    background-color: #f3f4f6;
+    text-decoration: none;
+    transition-duration: 0.1s;
+  }
+  
+  button:disabled {
+    background-color: #fafbfc;
+    border-color: rgba(27, 31, 35, 0.15);
+    color: #959da5;
+    cursor: default;
+  }
+  
+  button:active {
+    background-color: #edeff2;
+    box-shadow: rgba(225, 228, 232, 0.2) 0 1px 0 inset;
+    transition: none 0s;
+  }
+  
+  button:focus {
+    outline: 1px transparent;
+  }
+  
+  button:before {
+    display: none;
+  }
+  
+  button:-webkit-details-marker {
+    display: none;
+  }
+  
+  .product-gallery-one-content-product-btn{
+    
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 25px;
+  }

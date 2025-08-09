@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+/* From Uiverse.io by boryanakrasteva */ 
+.btn {
+    background-color: transparent;
+    position: relative;
+    border: none;
+  }
+  
+  .btn::after {
+    content: 'delete';
+    position: absolute;
+    top: -130%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: fit-content;
+    height: fit-content;
+    background-color: rgb(168, 7, 7);
+    padding: 4px 8px;
+    border-radius: 5px;
+    transition: .2s linear;
+    transition-delay: .2s;
+    color: white;
+    text-transform: uppercase;
+    font-size: 12px;
+    opacity: 0;
+    visibility: hidden;
+  }
+  
+  .icon {
+    transform: scale(1.2);
+    transition: .2s linear;
+  }
+  
+  .btn:hover > .icon {
+    transform: scale(1.5);
+  }
+  
+  .btn:hover > .icon path {
+    fill: rgb(168, 7, 7);
+  }
+  
+  .btn:hover::after {
+    visibility: visible;
+    opacity: 1;
+    top: -160%;
+  }
+/************************************/
+/* From Uiverse.io by aaronross1 */ 
+/* From Uiverse.io by andrew-demchenk0 */ 
+.button {
+  --bg-color: #fff;
+  --main-color: #323232;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  border: 2px solid var(--main-color);
+  background-color: var(--bg-color);
+  box-shadow: 4px 4px var(--main-color);
+  font-size: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.button:active {
+  box-shadow: 0px 0px var(--main-color);
+  transform: translate(3px, 3px);
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: var(--main-color);
+}
+  /**************************************/
+  /* Style cho button */
+.status-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  /* text-transform: uppercase; */
+  color: #fff;
+  display: inline-block;
+}
+
+.status-button.active {
+  background-color: #28a745; 
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.2);
+}
+
+.status-button.active:hover {
+  background-color: #218838; 
+  box-shadow: 0 8px 16px rgba(40, 167, 69, 0.3);
+}
+
+.status-button.inactive {
+  background-color: #dc3545; 
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.2);
+}
+
+.status-button.inactive:hover {
+  background-color: #c82333; 
+  box-shadow: 0 8px 16px rgba(220, 53, 69, 0.3);
+}
+
+.status-button:active {
+  transform: scale(0.95); 
+}
+
+.status-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.5); 
+}
+

@@ -1,0 +1,139 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+.review-container {
+    max-width: 610px;
+    margin: 80px auto;
+    margin-left: 12%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.rating-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.average-rating {
+    text-align: center;
+}
+
+.average-rating .score {
+    font-size: 32px;
+    color: #f39c12;
+    font-weight: bold;
+}
+
+.average-rating .stars {
+    font-size: 18px;
+    color: #f39c12;
+}
+
+.rating-distribution div {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.rating-distribution .bar {
+    width: 150px;
+    height: 8px;
+    background: #ddd;
+    margin: 0 10px;
+    position: relative;
+    border-radius: 4px;
+}
+
+.rating-distribution .bar div {
+    height: 100%;
+    background: #f39c12;
+    border-radius: 4px;
+}
+
+.reviews {
+    margin-top: 20px;
+}
+
+.review {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.review h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.review .purchased {
+    color: #28a745;
+    font-size: 14px;
+}
+
+.review p {
+    margin: 10px 0;
+    color: #555;
+}
+
+.customer-support {
+    font-size: 12px;
+    color: #888;
+}
+
+.write-review {
+    margin-top: 30px;
+}
+
+.write-review h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.write-review form {
+    display: flex;
+    flex-direction: column;
+}
+
+.write-review label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.write-review input, .write-review textarea, .write-review select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.write-review button {
+    padding: 10px;
+    background-color: #f39c12;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.write-review button:hover {
+    background-color: #e67e22;
+}
+
+

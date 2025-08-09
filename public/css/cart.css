@@ -1,0 +1,378 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .min {
+            display: flex;
+
+        }
+
+        .back {
+            background-color: #ffffff;
+        }
+
+        .cart-container {
+            max-width: 1000px;
+            margin: auto;
+            background: #ffffff;
+        }
+
+        .header {
+            padding: 15px;
+            background: #ffffff;
+            text-align: center;
+            position: relative;
+            font: 16px Arial, Helvetica, sans-serif;
+            font-weight: 600;
+        }
+
+        .back-button {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+
+        }
+
+        .delivery-options {
+            display: flex;
+            justify-content: space-around;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .delivery-option {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .recipient-info {
+            padding: 15px;
+            background: #f8f9fa;
+            margin: 10px;
+            border-radius: 8px;
+            position: relative;
+            font: 14px Arial, Helvetica, sans-serif;
+        }
+
+        .recipient-info .arrow {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .cart-content{
+            max-width: 1200px;
+        }
+
+        .cart-item {
+            padding-top: 80px;
+            padding-bottom: 80px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            gap: 20px;
+        }
+
+        .cart-end{
+            display: flex;
+            padding-top: 80px;
+            padding-bottom: 20px;
+            font-size: 17px;
+            font-family: 'SamsungOne400', sans-serif;
+            color: #1D1D1F;
+        }
+        .cart-ends{
+            display: flex;
+            padding-bottom: 20px;
+            font-size: 17px;
+            font-family: 'SamsungOne400', sans-serif;
+            color: #1D1D1F;
+        }
+
+        .item-image {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .item-details {
+            flex-grow: 1;
+        }
+        .cart-old{
+            display: flex;
+            flex-grow: 1;
+        }
+        .cart-olds{
+            display: flex;
+            flex-grow: 1;
+        }
+        .item-name {
+            font: 24px 'SamsungOne400',sans-serif;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .item-color {
+            color: #666;
+            /* font-size: 0.9em; */
+            font: 12px 'SamsungOne400',sans-serif;
+        }
+
+        .item-price {
+            margin-left: auto;
+            font: 24px 'SamsungOne400',sans-serif;
+            font-weight: 600;
+        }
+
+       
+         .item-prices{
+            display: flex;
+            margin-left: auto;
+         }
+
+         .cart-freeship{
+            display: flex;
+            margin-left: auto;  
+         }
+
+         
+
+        .carttotal-end {
+            position: absolute;
+            left: 17%;
+            font-size: 24px;
+            font-weight: bold;
+            font-family: 'SamsungOne400', sans-serif;
+      
+        }
+
+        .end-totals{
+            font-size: 24px;
+            font-weight: bold;
+            font-family: 'SamsungOne400', sans-serif;
+            padding-bottom: 60px;
+        }
+
+        .item-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .delete-btn {
+            color: #0066CF;
+            font: 17px 'SamsungOne400',sans-serif;
+            cursor: pointer;
+            position: absolute; 
+            padding-top: 12px;
+            right: 17%; 
+        }
+
+        .promotion-tag {
+            color: #2377e8;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 10px;
+            font: 12px Arial, Helvetica, sans-serif;
+        }
+
+        .special-requests {
+            padding: 15px;
+        }
+
+        .special-requests label {
+            display: block;
+            margin: 10px 0;
+        }
+
+        .payment-methods {
+            padding: 15px;
+        }
+
+        .payment-method {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 10px 0;
+        }
+
+        .total-section {
+            padding: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .total-amount {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 10px;
+      
+        }
+
+        .order-button {
+            height: 35px;
+            width: 290px;
+            padding: 15px;
+            background: #0071E3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            margin-top: 5px;
+            margin-bottom: 4.7%;
+            cursor: pointer;
+        }
+        .order-buttons {
+            height: 55px;
+            width: 360px;
+            padding: 15px;
+            background: #0071E3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            margin-top: 10px;
+            margin-bottom: 18%;
+            cursor: pointer;
+            float: right; /* Di chuyển nút sang bên phải */
+        }
+        
+
+        .points-info {
+            color: #666;
+            font-size: 0.9em;
+            text-align: right;
+            margin-top: 5px;
+        }
+
+        .check-rq {
+            font: 14px Arial, Helvetica, sans-serif;
+            color: #344054;
+        }
+
+        .check-rq-1 {
+            font: 14px Arial, Helvetica, sans-serif;
+            color: #344054;
+        }
+        @import url('https://fonts.cdnfonts.com/css/samsungone');
+        .note {
+          text-align: center;
+          font-size: 17px;
+          color: #666;
+          margin-bottom: 10px;
+          font-weight: 100;
+        }
+        .c-total{
+            text-align: center;
+          font-size: 40px;
+          font-family: 'SamsungOne400', sans-serif;
+          font-weight: 600;
+          margin-bottom: 10px;
+        }
+        .shipping-info {
+          text-align: center;
+          font-size: 17px;
+          font-family: 'SamsungOne400', sans-serif;
+          font-weight: 100;
+          color: #666;
+          margin-bottom: 20px;
+        }
+        .cart-order-detail{
+            margin-top: -7px;
+            font-size: 14px;
+            font-family: 'SamsungOne400', sans-serif;
+            font-weight: 100;
+        }
+        .cart-order-details{
+            margin-top: -2px;
+            font-size: 17px;
+            font-family: 'SamsungOne400', sans-serif;
+            font-weight: 100;
+        }
+        
+        hr{
+            border: 0; 
+            height: 1px; 
+            background-color: #E8E8EA; 
+        }
+        /*********************/
+        .products-frame {
+            background-color: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: relative;
+          }
+        
+          button {
+            appearance: none;
+            background-color: #fafbfc;
+            border: 1px solid rgba(27, 31, 35, 0.15);
+            border-radius: 6px;
+            box-shadow:
+              rgba(27, 31, 35, 0.04) 0 1px 0,
+              rgba(255, 255, 255, 0.25) 0 1px 0 inset;
+            box-sizing: border-box;
+            color: #24292e;
+            cursor: pointer;
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 20px;
+            list-style: none;
+            padding: 6px 16px;
+            position: relative;
+            transition: background-color 0.2s cubic-bezier(0.3, 0, 0.5, 1);
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+            vertical-align: middle;
+            white-space: nowrap;
+            word-wrap: break-word;
+          }
+          
+          button:disabled {
+            background-color: #fafbfc;
+            border-color: rgba(27, 31, 35, 0.15);
+            color: #959da5;
+            cursor: default;
+          }
+          
+          button:active {
+            background-color: #edeff2;
+            box-shadow: rgba(225, 228, 232, 0.2) 0 1px 0 inset;
+            transition: none 0s;
+          }
+          
+          button:focus {
+            outline: 1px transparent;
+          }
+          
+          button:before {
+            display: none;
+          }
+          
+          button:-webkit-details-marker {
+            display: none;
+          }
+          
+          .product-gallery-one-content-product-btn{
+            left: 50%;
+            transform: translateX(-50%);
+            margin: 25px;
+          }
+
+
+
+
+
+
